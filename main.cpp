@@ -9,12 +9,32 @@ struct Cell {
     bool isActive = false;
 };
 
+/*  
+    struct Cell {
+        sf::RectangleShape shape; // Forma de la celda
+        sf:: Time timeLeft = sf::Time::Zero;
+        bool isActive = false;
+    }
+*/
+
+/*
+    struc Cell {
+        sf::RectangleShape shape;
+        sf:: Time timeLeft = sf::Time::Zero;
+        bool isActive = false;
+    }
+*/
+
+
 int main() {
     // Configuración de la rejilla
     const int rows = 20;
     const int cols = 20;
     const float cellSize = 30.f;
+    // const float cellSize = 30.0f;
     const sf::Time duration = sf::seconds(3.0f);
+    // const sf::Time duration = sf::seconds(3.0f);
+    // cosnt sf::Time duration = sf::seconds(3.0f);
 
     sf::RenderWindow window(sf::VideoMode({(unsigned int)(cols * cellSize), (unsigned int)(rows * cellSize)}), "Rejilla Interactiva SFML 3");
 
@@ -28,6 +48,14 @@ int main() {
             grid[index].shape.setFillColor(sf::Color(50, 50, 50)); // Color base oscuro
         }
     }
+
+    /*
+    for (int y=0; y<rows; ++y){
+        for (int x=0; x<cols; ++x) {
+            
+        }
+    }
+    */
 
     // Generador de números aleatorios
     std::random_device rd;
